@@ -18,10 +18,10 @@
   "author": "Matthew Derman",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^20.17.24",
-    "esbuild": "^0.25.0",
-    "obsidian": "^1.12.3",
-    "typescript": "^5.7.3",
-    "vitest": "^3.0.7"
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
   }
 }
